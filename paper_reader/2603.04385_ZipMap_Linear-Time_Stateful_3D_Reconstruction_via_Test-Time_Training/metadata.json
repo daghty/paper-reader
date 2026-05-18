@@ -1,0 +1,63 @@
+{
+  "input": "https://arxiv.org/abs/2603.04385",
+  "arxiv_id": "2603.04385",
+  "title": "ZipMap: Linear-Time Stateful 3D Reconstruction via Test-Time Training",
+  "workspace_name": "2603.04385_ZipMap_Linear-Time_Stateful_3D_Reconstruction_via_Test-Time_Training",
+  "version": "v3",
+  "paper_id_with_version": "2603.04385v3",
+  "arxiv_abs_url": "https://arxiv.org/abs/2603.04385v3",
+  "arxiv_pdf_url": "https://arxiv.org/pdf/2603.04385v3.pdf",
+  "hjfy_url": "https://hjfy.top/arxiv/2603.04385v3",
+  "papers_cool_url": "https://papers.cool/arxiv/2603.04385v3",
+  "ar5iv_url": "https://ar5iv.org/html/2603.04385v3",
+  "arxiv_src_url": "https://arxiv.org/src/2603.04385v3",
+  "workspace": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2603.04385_ZipMap_Linear-Time_Stateful_3D_Reconstruction_via_Test-Time_Training",
+  "report_path": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2603.04385_ZipMap_Linear-Time_Stateful_3D_Reconstruction_via_Test-Time_Training/2603.04385_阅读报告.md",
+  "created_at": "2026-04-29T10:28:18.620618Z",
+  "internal_status": {
+    "hjfy_visit_status": "已尝试访问",
+    "papers_cool_rel_status": "已访问论文页，REL 结果待后续核实"
+  },
+  "paths": {
+    "raw_abs_html": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2603.04385_ZipMap_Linear-Time_Stateful_3D_Reconstruction_via_Test-Time_Training/raw/abs.html",
+    "raw_pdf": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2603.04385_ZipMap_Linear-Time_Stateful_3D_Reconstruction_via_Test-Time_Training/raw/paper.pdf",
+    "raw_ar5iv_html": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2603.04385_ZipMap_Linear-Time_Stateful_3D_Reconstruction_via_Test-Time_Training/raw/ar5iv.html",
+    "raw_src_tar": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2603.04385_ZipMap_Linear-Time_Stateful_3D_Reconstruction_via_Test-Time_Training/raw/source.tar",
+    "raw_hjfy_html": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2603.04385_ZipMap_Linear-Time_Stateful_3D_Reconstruction_via_Test-Time_Training/raw/hjfy.html",
+    "raw_papers_cool_html": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2603.04385_ZipMap_Linear-Time_Stateful_3D_Reconstruction_via_Test-Time_Training/raw/papers_cool.html",
+    "cache_references_json": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2603.04385_ZipMap_Linear-Time_Stateful_3D_Reconstruction_via_Test-Time_Training/cache/references.json",
+    "cache_images_manifest": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2603.04385_ZipMap_Linear-Time_Stateful_3D_Reconstruction_via_Test-Time_Training/cache/images_manifest.json"
+  },
+  "fetch_results": {
+    "arxiv_abs": {
+      "ok": true,
+      "status_code": 200,
+      "url": "https://arxiv.org/abs/2603.04385v3"
+    },
+    "arxiv_pdf": {
+      "ok": true,
+      "status_code": 200,
+      "url": "https://arxiv.org/pdf/2603.04385v3.pdf"
+    },
+    "ar5iv": {
+      "ok": true,
+      "status_code": 200,
+      "url": "https://ar5iv.org/html/2603.04385v3"
+    },
+    "arxiv_src": {
+      "ok": true,
+      "status_code": 200,
+      "url": "https://arxiv.org/src/2603.04385v3"
+    },
+    "hjfy": {
+      "ok": true,
+      "status_code": 200,
+      "url": "https://hjfy.top/arxiv/2603.04385v3"
+    },
+    "papers_cool": {
+      "ok": true,
+      "status_code": 200,
+      "url": "https://papers.cool/arxiv/2603.04385v3"
+    }
+  }
+}

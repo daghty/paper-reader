@@ -1,0 +1,308 @@
+{
+  "1812.07035": {
+    "domain": ["3D视觉"],
+    "method": [],
+    "task": ["多任务泛化"],
+    "status": "已读",
+    "confidence": 0.82,
+    "rationale": "论文讨论神经网络中的 3D 旋转表示连续性，主要服务 3D 视觉和机器人表示学习。",
+    "needsReview": false
+  },
+  "2404.11735": {
+    "domain": ["3D视觉", "机器人"],
+    "method": [],
+    "task": ["多任务泛化"],
+    "status": "已读",
+    "confidence": 0.82,
+    "rationale": "论文系统梳理 SO(3) 旋转学习，覆盖 3D 视觉和机器人学。",
+    "needsReview": false
+  },
+  "2502.13144": {
+    "domain": ["自动驾驶"],
+    "method": ["强化学习", "3DGS"],
+    "task": ["轨迹规划"],
+    "status": "已读",
+    "confidence": 0.92,
+    "rationale": "论文使用大规模 3DGS 仿真和强化学习训练端到端驾驶策略。",
+    "needsReview": false
+  },
+  "2505.17685": {
+    "domain": ["自动驾驶"],
+    "method": ["VLA", "世界模型"],
+    "task": ["轨迹规划"],
+    "status": "已读",
+    "confidence": 0.9,
+    "rationale": "论文将时空视觉 CoT 和世界模型思路用于自动驾驶轨迹规划。",
+    "needsReview": false
+  },
+  "2506.13757": {
+    "domain": ["自动驾驶"],
+    "method": ["VLA", "强化学习"],
+    "task": ["轨迹规划"],
+    "status": "重点",
+    "confidence": 0.94,
+    "rationale": "论文提出 AutoVLA，并通过强化学习微调提升自动驾驶规划。",
+    "needsReview": false
+  },
+  "2509.23589": {
+    "domain": ["自动驾驶"],
+    "method": ["扩散模型"],
+    "task": ["轨迹规划"],
+    "status": "已读",
+    "confidence": 0.9,
+    "rationale": "论文用 diffusion bridge policy 做闭环轨迹规划。",
+    "needsReview": false
+  },
+  "2511.18810": {
+    "domain": ["机器人"],
+    "method": ["VLA"],
+    "task": ["多任务泛化"],
+    "status": "已读",
+    "confidence": 0.9,
+    "rationale": "论文面向通用 VLA 智能体，核心是跨技能模型合并和多任务泛化。",
+    "needsReview": false
+  },
+  "2511.20620": {
+    "domain": ["机器人", "3D视觉"],
+    "method": [],
+    "task": ["场景重建"],
+    "status": "已读",
+    "confidence": 0.78,
+    "rationale": "论文围绕具身 AI 的几何仿真、3D 重建和新视角合成。",
+    "needsReview": false
+  },
+  "2511.23369": {
+    "domain": ["自动驾驶"],
+    "method": ["3DGS"],
+    "task": ["轨迹规划"],
+    "status": "已读",
+    "confidence": 0.86,
+    "rationale": "论文利用真实世界仿真规模化训练驾驶策略。",
+    "needsReview": false
+  },
+  "2512.02012": {
+    "domain": ["视觉基础模型"],
+    "method": [],
+    "task": ["高效推理"],
+    "status": "复查",
+    "confidence": 0.62,
+    "rationale": "论文标题指向 fastforward 生成模型，但当前标签枚举缺少更精确的生成模型标签。",
+    "needsReview": true
+  },
+  "2512.22939": {
+    "domain": ["自动驾驶"],
+    "method": ["VLA"],
+    "task": ["轨迹规划"],
+    "status": "已读",
+    "confidence": 0.9,
+    "rationale": "论文用认知潜变量推理做自动驾驶 VLA 分层轨迹规划。",
+    "needsReview": false
+  },
+  "2602.10109": {
+    "domain": ["机器人"],
+    "method": ["VLA"],
+    "task": ["多任务泛化"],
+    "status": "已读",
+    "confidence": 0.88,
+    "rationale": "论文研究机器人 VLA 的空间引导训练和模仿学习。",
+    "needsReview": false
+  },
+  "2602.19035": {
+    "domain": ["自动驾驶", "3D视觉"],
+    "method": ["视觉里程计"],
+    "task": ["场景重建"],
+    "status": "已读",
+    "confidence": 0.88,
+    "rationale": "论文聚焦开放世界视觉里程计和时序动态感知。",
+    "needsReview": false
+  },
+  "2602.20309": {
+    "domain": ["机器人"],
+    "method": ["VLA", "量化"],
+    "task": ["高效推理"],
+    "status": "已读",
+    "confidence": 0.92,
+    "rationale": "论文针对 VLA 模型做后训练量化和高效部署。",
+    "needsReview": false
+  },
+  "2602.21172": {
+    "domain": ["自动驾驶"],
+    "method": ["VLA", "强化学习"],
+    "task": ["轨迹规划"],
+    "status": "已读",
+    "confidence": 0.9,
+    "rationale": "论文研究无需显式推理的数据高效自动驾驶 VLA。",
+    "needsReview": false
+  },
+  "2602.21952": {
+    "domain": ["自动驾驶"],
+    "method": ["VLA"],
+    "task": ["轨迹规划"],
+    "status": "已读",
+    "confidence": 0.88,
+    "rationale": "论文引入渐进式多模态推理用于自动驾驶 VLM/VLA 规划。",
+    "needsReview": false
+  },
+  "2603.03195": {
+    "domain": ["机器人"],
+    "method": ["VLA", "世界模型"],
+    "task": ["轨迹规划"],
+    "status": "已读",
+    "confidence": 0.9,
+    "rationale": "论文用潜动作世界模型支持机器人 VLA 推理。",
+    "needsReview": false
+  },
+  "2603.04385": {
+    "domain": ["3D视觉"],
+    "method": ["测试时训练"],
+    "task": ["场景重建"],
+    "status": "重点",
+    "confidence": 0.93,
+    "rationale": "论文提出基于测试时训练的线性时间 3D 重建模型。",
+    "needsReview": false
+  },
+  "2603.05078": {
+    "domain": ["3D视觉"],
+    "method": [],
+    "task": ["场景重建", "高效推理"],
+    "status": "已读",
+    "confidence": 0.82,
+    "rationale": "论文研究动态场景 4D 重建和流式推理。",
+    "needsReview": false
+  },
+  "2603.07552": {
+    "domain": ["自动驾驶", "3D视觉"],
+    "method": ["3DGS"],
+    "task": ["场景重建"],
+    "status": "已读",
+    "confidence": 0.9,
+    "rationale": "论文面向自动驾驶场景的前馈 4D Gaussian Splatting 重建。",
+    "needsReview": false
+  },
+  "2603.07648": {
+    "domain": ["机器人"],
+    "method": ["VLA"],
+    "task": ["多任务泛化"],
+    "status": "已读",
+    "confidence": 0.86,
+    "rationale": "论文用原子技能学习提升机器人 VLA 长程操作能力。",
+    "needsReview": false
+  },
+  "2603.11106": {
+    "domain": ["机器人"],
+    "method": [],
+    "task": ["异常检测"],
+    "status": "已读",
+    "confidence": 0.84,
+    "rationale": "论文研究机器人操作策略的实时异常检测和 OOD 监控。",
+    "needsReview": false
+  },
+  "2604.00969": {
+    "domain": ["自动驾驶", "3D视觉"],
+    "method": ["世界模型", "3DGS"],
+    "task": ["场景重建"],
+    "status": "已读",
+    "confidence": 0.9,
+    "rationale": "论文提出面向自动驾驶的高斯中心世界模型预训练。",
+    "needsReview": false
+  },
+  "2604.02190": {
+    "domain": ["自动驾驶"],
+    "method": ["VLA"],
+    "task": ["轨迹规划"],
+    "status": "已读",
+    "confidence": 0.88,
+    "rationale": "论文统一自动驾驶理解、感知和动作规划。",
+    "needsReview": false
+  },
+  "2604.05212": {
+    "domain": ["3D视觉"],
+    "method": ["开放词汇检测"],
+    "task": ["目标检测"],
+    "status": "已读",
+    "confidence": 0.9,
+    "rationale": "论文研究开放世界 2D 框到 3D 检测的稳健提升。",
+    "needsReview": false
+  },
+  "2604.08532": {
+    "domain": ["3D视觉"],
+    "method": ["蒸馏"],
+    "task": ["场景重建"],
+    "status": "已读",
+    "confidence": 0.86,
+    "rationale": "论文通过自蒸馏改进 4D 感知和多视角重建。",
+    "needsReview": false
+  },
+  "2604.08542": {
+    "domain": ["3D视觉"],
+    "method": ["测试时训练"],
+    "task": ["场景重建"],
+    "status": "已读",
+    "confidence": 0.92,
+    "rationale": "论文用测试时训练扩展大规模 3D 重建。",
+    "needsReview": false
+  },
+  "2604.08626": {
+    "domain": ["3D视觉"],
+    "method": ["开放词汇检测"],
+    "task": ["目标检测"],
+    "status": "已读",
+    "confidence": 0.9,
+    "rationale": "论文面向开放场景的可提示式 3D 检测。",
+    "needsReview": false
+  },
+  "2604.09059": {
+    "domain": ["自动驾驶"],
+    "method": ["VLA", "世界模型"],
+    "task": ["轨迹规划"],
+    "status": "已读",
+    "confidence": 0.9,
+    "rationale": "论文学习自动驾驶 VLA 世界模型，用于预测想象和规划。",
+    "needsReview": false
+  },
+  "2604.13016": {
+    "domain": ["大模型训练"],
+    "method": ["蒸馏"],
+    "task": ["高效推理"],
+    "status": "已读",
+    "confidence": 0.86,
+    "rationale": "论文研究大语言模型 on-policy 蒸馏机制和配方。",
+    "needsReview": false
+  },
+  "2604.15308": {
+    "domain": ["自动驾驶"],
+    "method": ["强化学习"],
+    "task": ["轨迹规划"],
+    "status": "重点",
+    "confidence": 0.92,
+    "rationale": "论文扩展生成器-判别器框架下的强化学习驾驶训练。",
+    "needsReview": false
+  },
+  "2604.18486": {
+    "domain": ["自动驾驶"],
+    "method": ["VLA", "世界模型"],
+    "task": ["轨迹规划"],
+    "status": "已读",
+    "confidence": 0.9,
+    "rationale": "论文研究自动驾驶 VLA 的隐式思维链和世界模型辅助规划。",
+    "needsReview": false
+  },
+  "2604.20329": {
+    "domain": ["视觉基础模型"],
+    "method": [],
+    "task": ["多任务泛化"],
+    "status": "已读",
+    "confidence": 0.82,
+    "rationale": "论文研究图像生成器作为通用视觉学习器。",
+    "needsReview": false
+  },
+  "2605.11817": {
+    "domain": ["机器人"],
+    "method": ["VLA"],
+    "task": ["高效推理"],
+    "status": "已读",
+    "confidence": 0.86,
+    "rationale": "论文通过可微网格采样剪枝提升 VLA 推理效率。",
+    "needsReview": false
+  }
+}

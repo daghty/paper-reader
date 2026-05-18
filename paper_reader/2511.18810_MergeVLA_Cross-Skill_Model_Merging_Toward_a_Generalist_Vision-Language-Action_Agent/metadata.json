@@ -1,0 +1,31 @@
+{
+  "input": "2511.18810",
+  "arxiv_id": "2511.18810",
+  "title": "MergeVLA: Cross-Skill Model Merging Toward a Generalist Vision-Language-Action Agent",
+  "workspace_name": "2511.18810_MergeVLA_Cross-Skill_Model_Merging_Toward_a_Generalist_Vision-Language-Action_Agent",
+  "version": "v2",
+  "paper_id_with_version": "2511.18810v2",
+  "arxiv_abs_url": "https://arxiv.org/abs/2511.18810v2",
+  "arxiv_pdf_url": "https://arxiv.org/pdf/2511.18810v2.pdf",
+  "hjfy_url": "https://hjfy.top/arxiv/2511.18810v2",
+  "papers_cool_url": "https://papers.cool/arxiv/2511.18810v2",
+  "ar5iv_url": "https://ar5iv.org/html/2511.18810v2",
+  "arxiv_src_url": "https://arxiv.org/src/2511.18810v2",
+  "workspace": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2511.18810_MergeVLA_Cross-Skill_Model_Merging_Toward_a_Generalist_Vision-Language-Action_Agent",
+  "report_path": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2511.18810_MergeVLA_Cross-Skill_Model_Merging_Toward_a_Generalist_Vision-Language-Action_Agent/2511.18810_\u9605\u8bfb\u62a5\u544a.md",
+  "created_at": "2026-05-14T07:38:08.149185Z",
+  "internal_status": {
+    "hjfy_visit_status": "\u5df2\u5c1d\u8bd5",
+    "papers_cool_rel_status": "\u5df2\u5c1d\u8bd5\uff0c\u672a\u83b7\u53d6REL"
+  },
+  "paths": {
+    "raw_abs_html": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2511.18810_MergeVLA_Cross-Skill_Model_Merging_Toward_a_Generalist_Vision-Language-Action_Agent/raw/abs.html",
+    "raw_pdf": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2511.18810_MergeVLA_Cross-Skill_Model_Merging_Toward_a_Generalist_Vision-Language-Action_Agent/raw/paper.pdf",
+    "raw_ar5iv_html": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2511.18810_MergeVLA_Cross-Skill_Model_Merging_Toward_a_Generalist_Vision-Language-Action_Agent/raw/ar5iv.html",
+    "raw_src_tar": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2511.18810_MergeVLA_Cross-Skill_Model_Merging_Toward_a_Generalist_Vision-Language-Action_Agent/raw/source.tar",
+    "raw_hjfy_html": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2511.18810_MergeVLA_Cross-Skill_Model_Merging_Toward_a_Generalist_Vision-Language-Action_Agent/raw/hjfy.html",
+    "raw_papers_cool_html": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2511.18810_MergeVLA_Cross-Skill_Model_Merging_Toward_a_Generalist_Vision-Language-Action_Agent/raw/papers_cool.html",
+    "cache_references_json": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2511.18810_MergeVLA_Cross-Skill_Model_Merging_Toward_a_Generalist_Vision-Language-Action_Agent/cache/references.json",
+    "cache_images_manifest": "/home/calmcar/Documents/Obsidian Vault/paper_reader/2511.18810_MergeVLA_Cross-Skill_Model_Merging_Toward_a_Generalist_Vision-Language-Action_Agent/cache/images_manifest.json"
+  }
+}

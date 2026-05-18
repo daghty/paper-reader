@@ -1,0 +1,26 @@
+{
+  "name": "paper-reader-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build:data && vite --host 0.0.0.0",
+    "build:data": "node scripts/build-site-data.mjs",
+    "build": "npm run build:data && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "katex": "^0.16.11",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^9.0.1",
+    "rehype-katex": "^7.0.1",
+    "remark-gfm": "^4.0.0",
+    "remark-math": "^6.0.0",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.11"
+  },
+  "devDependencies": {}
+}

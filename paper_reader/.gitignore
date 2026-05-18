@@ -1,0 +1,8 @@
+node_modules/
+dist/
+public/papers/
+src/generated/site-data.json
+*/raw/
+*/cache/
+*/logs/
+*.tsbuildinfo

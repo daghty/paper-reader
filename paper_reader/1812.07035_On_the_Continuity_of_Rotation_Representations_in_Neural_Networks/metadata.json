@@ -1,0 +1,63 @@
+{
+  "input": "https://arxiv.org/abs/1812.07035",
+  "arxiv_id": "1812.07035",
+  "title": "On the Continuity of Rotation Representations in Neural Networks",
+  "workspace_name": "1812.07035_On_the_Continuity_of_Rotation_Representations_in_Neural_Networks",
+  "version": "v4",
+  "paper_id_with_version": "1812.07035v4",
+  "arxiv_abs_url": "https://arxiv.org/abs/1812.07035v4",
+  "arxiv_pdf_url": "https://arxiv.org/pdf/1812.07035v4.pdf",
+  "hjfy_url": "https://hjfy.top/arxiv/1812.07035v4",
+  "papers_cool_url": "https://papers.cool/arxiv/1812.07035v4",
+  "ar5iv_url": "https://ar5iv.org/html/1812.07035v4",
+  "arxiv_src_url": "https://arxiv.org/src/1812.07035v4",
+  "workspace": "/home/calmcar/Documents/Obsidian Vault/paper_reader/1812.07035_On_the_Continuity_of_Rotation_Representations_in_Neural_Networks",
+  "report_path": "/home/calmcar/Documents/Obsidian Vault/paper_reader/1812.07035_On_the_Continuity_of_Rotation_Representations_in_Neural_Networks/1812.07035_阅读报告.md",
+  "created_at": "2026-04-29T05:11:27.801520Z",
+  "internal_status": {
+    "hjfy_visit_status": "已尝试访问",
+    "papers_cool_rel_status": "已访问论文页，REL 结果待后续核实"
+  },
+  "paths": {
+    "raw_abs_html": "/home/calmcar/Documents/Obsidian Vault/paper_reader/1812.07035_On_the_Continuity_of_Rotation_Representations_in_Neural_Networks/raw/abs.html",
+    "raw_pdf": "/home/calmcar/Documents/Obsidian Vault/paper_reader/1812.07035_On_the_Continuity_of_Rotation_Representations_in_Neural_Networks/raw/paper.pdf",
+    "raw_ar5iv_html": "/home/calmcar/Documents/Obsidian Vault/paper_reader/1812.07035_On_the_Continuity_of_Rotation_Representations_in_Neural_Networks/raw/ar5iv.html",
+    "raw_src_tar": "/home/calmcar/Documents/Obsidian Vault/paper_reader/1812.07035_On_the_Continuity_of_Rotation_Representations_in_Neural_Networks/raw/source.tar",
+    "raw_hjfy_html": "/home/calmcar/Documents/Obsidian Vault/paper_reader/1812.07035_On_the_Continuity_of_Rotation_Representations_in_Neural_Networks/raw/hjfy.html",
+    "raw_papers_cool_html": "/home/calmcar/Documents/Obsidian Vault/paper_reader/1812.07035_On_the_Continuity_of_Rotation_Representations_in_Neural_Networks/raw/papers_cool.html",
+    "cache_references_json": "/home/calmcar/Documents/Obsidian Vault/paper_reader/1812.07035_On_the_Continuity_of_Rotation_Representations_in_Neural_Networks/cache/references.json",
+    "cache_images_manifest": "/home/calmcar/Documents/Obsidian Vault/paper_reader/1812.07035_On_the_Continuity_of_Rotation_Representations_in_Neural_Networks/cache/images_manifest.json"
+  },
+  "fetch_results": {
+    "arxiv_abs": {
+      "ok": true,
+      "status_code": 200,
+      "url": "https://arxiv.org/abs/1812.07035v4"
+    },
+    "arxiv_pdf": {
+      "ok": true,
+      "status_code": 200,
+      "url": "https://arxiv.org/pdf/1812.07035v4.pdf"
+    },
+    "ar5iv": {
+      "ok": true,
+      "status_code": 200,
+      "url": "https://ar5iv.org/html/1812.07035v4"
+    },
+    "arxiv_src": {
+      "ok": true,
+      "status_code": 200,
+      "url": "https://arxiv.org/src/1812.07035v4"
+    },
+    "hjfy": {
+      "ok": true,
+      "status_code": 200,
+      "url": "https://hjfy.top/arxiv/1812.07035v4"
+    },
+    "papers_cool": {
+      "ok": true,
+      "status_code": 200,
+      "url": "https://papers.cool/arxiv/1812.07035v4"
+    }
+  }
+}
